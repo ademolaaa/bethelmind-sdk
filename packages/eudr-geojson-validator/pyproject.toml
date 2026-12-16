@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bethelmind-eudr-validator"
+version = "1.0.0"
+description = "Local-first EU Deforestation Regulation (EUDR) GeoJSON polygon validator CLI & library. Supports satellite baseline & CBAM XML via BETHELMIND_API_KEY."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Bethelmind Analytics", email = "bethelmindrecruit@gmail.com" }]
+keywords = ["eudr", "geojson", "esg", "deforestation", "cbam", "compliance", "cli"]
+
+[project.scripts]
+eudr-validate = "eudr_geojson_validator.cli:main"

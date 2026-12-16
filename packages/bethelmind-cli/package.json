@@ -1,0 +1,15 @@
+{
+  "name": "bethelmind-cli",
+  "version": "1.0.0",
+  "description": "Unified master CLI for Bethelmind Analytics: B2B Email Verifier, HTML-to-Markdown, SEO/SSL Audit, and EU ESG Compliance.",
+  "type": "module",
+  "bin": {
+    "bethelmind-cli": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "echo 'No build step required'"
+  },
+  "keywords": ["bethelmind", "aeropilot", "b2b-verifier", "seo-audit", "eudr", "cli"],
+  "author": "Bethelmind Analytics <bethelmindrecruit@gmail.com>",
+  "license": "MIT"
+}

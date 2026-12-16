@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "b2b-email-verifier"
+version = "1.0.0"
+description = "Local-first B2B email syntax & disposable domain verifier CLI + Python library. Supports cloud SMTP RCPT TO & bulk CSV via BETHELMIND_API_KEY."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Bethelmind Analytics", email = "bethelmindrecruit@gmail.com" }]
+keywords = ["email-verifier", "email-validation", "b2b-leads", "smtp", "deliverability", "cli"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Communications :: Email",
+]
+
+[project.scripts]
+b2b-email-verifier = "b2b_email_verifier.cli:main"

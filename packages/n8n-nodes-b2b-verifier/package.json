@@ -1,0 +1,16 @@
+{
+  "name": "n8n-nodes-b2b-verifier",
+  "version": "1.0.0",
+  "description": "n8n community node for Bethelmind B2B Email Verification, HTML-to-Markdown, and EU ESG (EUDR/CBAM) Compliance APIs.",
+  "keywords": ["n8n-community-node-package", "n8n", "b2b-leads", "email-verifier", "esg", "eudr"],
+  "author": "Bethelmind Analytics <bethelmindrecruit@gmail.com>",
+  "license": "MIT",
+  "main": "index.js",
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": ["dist/nodes/BethelmindVerifier.node.js"]
+  },
+  "scripts": {
+    "build": "echo 'Ready for n8n node build'"
+  }
+}

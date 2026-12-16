@@ -1,0 +1,51 @@
+{
+  "name": "b2b-email-verify",
+  "version": "1.0.0",
+  "description": "Zero-dependency local B2B email syntax, disposable domain & DNS MX verifier CLI + SDK. Supports cloud SMTP RCPT TO & bulk CSV via BETHELMIND_API_KEY.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "bin": {
+    "b2b-email-verify": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts src/cli.ts --format esm,cjs --dts --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "email-verifier",
+    "email-validation",
+    "b2b-leads",
+    "mx-lookup",
+    "disposable-email",
+    "smtp-verify",
+    "lead-generation",
+    "deliverability",
+    "cli",
+    "sdk",
+    "typescript"
+  ],
+  "author": "Bethelmind Analytics <bethelmindrecruit@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://www.bethelmindanalytics.com",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
