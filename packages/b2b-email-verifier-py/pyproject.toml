@@ -21,3 +21,6 @@ classifiers = [
 
 [project.scripts]
 b2b-email-verifier = "b2b_email_verifier.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/b2b_email_verifier"]
