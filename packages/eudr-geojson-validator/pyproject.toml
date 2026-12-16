@@ -13,3 +13,6 @@ keywords = ["eudr", "geojson", "esg", "deforestation", "cbam", "compliance", "cl
 
 [project.scripts]
 eudr-validate = "eudr_geojson_validator.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eudr_geojson_validator"]
