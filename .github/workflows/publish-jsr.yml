@@ -1,0 +1,24 @@
+name: Publish JSR Packages (OIDC)
+on:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish-jsr:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        package:
+          - packages/b2b-email-verify
+          - packages/web-to-md-cli
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Publish to JSR
+        working-directory: ${{ matrix.package }}
+        run: npx jsr publish --allow-dirty
