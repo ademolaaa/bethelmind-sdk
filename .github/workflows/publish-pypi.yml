@@ -1,0 +1,27 @@
+name: Publish PyPI Packages (OIDC Trusted Publishing)
+on:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish-pypi:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        package:
+          - packages/b2b-email-verifier-py
+          - packages/eudr-geojson-validator
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Build distribution
+        working-directory: ${{ matrix.package }}
+        run: uv build
+      - name: Publish to PyPI via OIDC
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: ${{ matrix.package }}/dist
+          skip-existing: true
